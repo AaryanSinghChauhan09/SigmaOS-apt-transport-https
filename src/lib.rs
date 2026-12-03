@@ -1,6 +1,6 @@
 //! SigmaOS-apt-transport-https — HTTPS acquisition method for APT.
 //!
-//! Inspired by Debian's `apt-transport-https`: the mechanism that lets apt
+//! SigmaOS-native component's `apt-transport-https`: the mechanism that lets apt
 //! fetch `deb https://...` sources over TLS. This crate models the transport
 //! method — parsing `https://` source URIs into (scheme, host, port, path)
 //! and reporting the method's capabilities (TLS required, default port 443)
