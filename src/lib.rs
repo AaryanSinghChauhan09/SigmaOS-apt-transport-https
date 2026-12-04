@@ -50,21 +50,21 @@ impl HttpsMethod {
 
     /// Whether `uri` uses the `https` scheme.
     pub fn supports(uri: &str) -> bool {
-        uri.trim_start().to_ascii_lowercase().starts_with("https://")
+        uri.trim_start()
+            .to_ascii_lowercase()
+            .starts_with("https://")
     }
 
     /// Parse an `https://` URI. Rejects other schemes and malformed input.
     pub fn parse(uri: &str) -> ComponentResult<HttpsUri> {
         let uri = uri.trim();
-        let rest = uri
-            .strip_prefix("https://")
-            .ok_or_else(|| {
-                if let Some((scheme, _)) = uri.split_once("://") {
-                    ComponentError::BadScheme(scheme.to_string())
-                } else {
-                    ComponentError::InvalidUri(uri.to_string())
-                }
-            })?;
+        let rest = uri.strip_prefix("https://").ok_or_else(|| {
+            if let Some((scheme, _)) = uri.split_once("://") {
+                ComponentError::BadScheme(scheme.to_string())
+            } else {
+                ComponentError::InvalidUri(uri.to_string())
+            }
+        })?;
         if rest.is_empty() {
             return Err(ComponentError::InvalidUri(uri.to_string()));
         }
@@ -87,7 +87,10 @@ impl HttpsMethod {
                 Some(end) => {
                     let host = &hostport[..=end];
                     let after = &hostport[end + 1..];
-                    let port = after.strip_prefix(':').and_then(|p| p.parse().ok()).unwrap_or(443);
+                    let port = after
+                        .strip_prefix(':')
+                        .and_then(|p| p.parse().ok())
+                        .unwrap_or(443);
                     (host.to_string(), port)
                 }
                 None => return Err(ComponentError::InvalidUri(uri.to_string())),
@@ -103,7 +106,12 @@ impl HttpsMethod {
         if host.is_empty() {
             return Err(ComponentError::InvalidUri(uri.to_string()));
         }
-        Ok(HttpsUri { host, port, path: path.to_string(), userinfo })
+        Ok(HttpsUri {
+            host,
+            port,
+            path: path.to_string(),
+            userinfo,
+        })
     }
 }
 
@@ -152,8 +160,14 @@ mod tests {
 
     #[test]
     fn rejects_non_https() {
-        assert!(matches!(HttpsMethod::parse("http://x/y"), Err(ComponentError::BadScheme(_))));
-        assert!(matches!(HttpsMethod::parse("not a uri"), Err(ComponentError::InvalidUri(_))));
+        assert!(matches!(
+            HttpsMethod::parse("http://x/y"),
+            Err(ComponentError::BadScheme(_))
+        ));
+        assert!(matches!(
+            HttpsMethod::parse("not a uri"),
+            Err(ComponentError::InvalidUri(_))
+        ));
         assert!(HttpsMethod::parse("https://").is_err());
     }
 
