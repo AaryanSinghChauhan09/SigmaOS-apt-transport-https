@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-apt-transport-https
 - **Description:** HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor.
-- **Implementation:** Rust crate — 2 source file(s), ~219 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~631 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** feat: apt acquisition-method model (schemes, proxy, Acquire::, deb lines) (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-https.git
-- **Unpushed commits:** 2
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** component
@@ -33,6 +33,10 @@ Inspired by: Debian apt-transport-https
   conventions where applicable — maintainer-script ordering
   (preinst/postinst/prerm/postrm), conffile handling,
   menu/doc registration, and clean upgrade/downgrade paths.
+- apt family: honor `deb`/`deb-src` sources.list syntax
+  (incl. `[options]` and deb822 `.sources`), the
+  `/var/lib/apt/lists` index layout, `Acquire::<method>::*`
+  config keys, and InRelease/By-Hash verification semantics.
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
