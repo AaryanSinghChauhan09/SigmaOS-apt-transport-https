@@ -1,6 +1,6 @@
 ---
 name: sigmaos-apt-transport-https-maintenance
-description: Maintain SigmaOS-apt-transport-https (system): HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor.
+description: "Maintain SigmaOS-apt-transport-https (system): HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor."
 ---
 
 # SigmaOS-apt-transport-https Maintenance & Parity Skill
