@@ -1,6 +1,6 @@
 # SigmaOS-apt-transport-https
 
-No GitHub description is set; component scope remains unclassified.
+HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor.
 
 - **Category:** Package Management
 - **Engine:** package_manager
