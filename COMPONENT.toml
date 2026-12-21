@@ -7,7 +7,7 @@ description = "HTTPS APT transport method: https:// URI parser (host/port/path/u
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["apt-transport-https", "sigmaos-apt-transport-https"]
 depends_on = []
 
 [maturity]
