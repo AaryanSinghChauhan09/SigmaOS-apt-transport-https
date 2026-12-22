@@ -2,7 +2,7 @@
 name = "apt-transport-https"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS SigmaOS-apt-transport-https component - SigmaOS-native component"
+description = "HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor."
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-https"
 
