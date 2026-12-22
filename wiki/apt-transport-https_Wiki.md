@@ -4,7 +4,7 @@ HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) 
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `apt-transport-https`, `sigmaos-apt-transport-https`
 - **Maturity:** Implemented
 - **Language:** rust
 
