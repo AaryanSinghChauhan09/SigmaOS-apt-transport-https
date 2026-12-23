@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
