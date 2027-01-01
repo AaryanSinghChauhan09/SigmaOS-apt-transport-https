@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor.
- HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor.
+ SigmaOS component: HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor.
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
