@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [apt-transport-https_Wiki](apt-transport-https_Wiki.md) — SigmaOS-apt-transport-https Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-apt-transport-https — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-apt-transport-https — Regression Matrix
 - [SIGMAOS-APT-TRANSPORT-HTTPS_Wiki](SIGMAOS-APT-TRANSPORT-HTTPS_Wiki.md) — SigmaOS-SigmaOS-apt-transport-https Component Wiki
 
