@@ -1,0 +1,1 @@
+**SigmaOS-apt-transport-https** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-https) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-https/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
