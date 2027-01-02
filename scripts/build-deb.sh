@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-apt-transport-https"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/apt_transport_https" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/apt-transport-https" \
         "${STAGE}/usr/bin/sigmaos-apt-transport-https"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-apt-transport-https/copyright"
